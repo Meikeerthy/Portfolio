@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEIKEERTHY L | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --neon-blue: #00f2fe;
+            --neon-pink: #fe00f2;
+            --dark-bg: #0a0a12;
+            --darker-bg: #05050a;
+            --card-bg: rgba(15, 15, 25, 0.8);
+            --text: #e0e0ff;
+            --text-dim: #a0a0c0;
+            --glow: 0 0 15px rgba(0, 242, 254, 0.5);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Rajdhani', 'Segoe UI', sans-serif;
+        }
+
+        @font-face {
+            font-family: 'Rajdhani';
+            src: url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;700&display=swap');
+        }
+
+        body {
+            background: var(--dark-bg);
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+     
+        .container {
+            margin-left: 20%;
+            margin-right: 20%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            margin-bottom: 5rem;
+            padding-top: 3rem;
+        }
+
+        .profile-img {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--neon-blue);
+            box-shadow: var(--glow);
+            position: relative;
+            z-index: 1;
+        }
+
+        .header-content {
+            flex: 1;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(90deg, var(--neon-blue), var(--neon-pink));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: 2px;
+        }
+
+        .title {
+            color: var(--neon-blue);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        .bio {
+            color: var(--text-dim);
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        .section {
+            margin-bottom: 4rem;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: var(--neon-blue);
+            position: relative;
+            display: inline-block;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--neon-blue), var(--neon-pink));
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            padding: 2rem;
+            border: 1px solid rgba(0, 242, 254, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--glow);
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--neon-blue), var(--neon-pink));
+        }
+
+        .skill h3 {
+            color: var(--neon-blue);
+            margin-bottom: 1rem;
+        }
+
+        .skill-list {
+            list-style-type: none;
+        }
+
+        .skill-list li {
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .skill-list li::before {
+            content: '▹';
+            color: var(--neon-pink);
+            margin-right: 10px;
+        }
+
+        .project h3 {
+            color: white;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .project p {
+            color: var(--text-dim);
+            margin-bottom: 1.5rem;
+        }
+
+        .project a {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--neon-pink);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact h3 i{
+          font-size: 2rem;
+          margin: 20px;
+          color: var(--neon-blue);
+        }
+        .contact a {
+            padding: 10px;
+      color:var(--primary);
+      background-color: var(--bg);
+      border-radius: 40%;
+      margin-left: 10px;
+      font-size: 2rem;
+      margin-right: 10px;
+      color: var(--neon-blue);
+            border: 1px solid var(--neon-blue);
+            transition: all 0.3s;
+        }
+        
+
+        .contact a:hover {
+            background: var(--neon-blue);
+            color: var(--dark-bg);
+            transform: translateY(-3px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-dim);
+            margin-top: 4rem;
+            border-top: 1px solid rgba(0, 242, 254, 0.1);
+        }
+        .custom-section li{
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .profile-img {
+                width: 150px;
+                height: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="Mei port.png" alt="MEIKEERTHY L" class="profile-img">
+            <div class="header-content">
+                <h1> I am<ii style="color: white;">MEIKEERTHY L</ii></h1>
+                <p class="bio"> Motivated Computer Science student with a strong interest in design and creative problem-solving. Eager to apply
+ theoretical knowledge to real-world projects in a dynamic environment. Enthusiastic about learning UX, visual, and
+ motion design, while leveraging programming and logical thinking skills to contribute effectively within a team.
+ Committed to continuous learning and exploring new technologies to grow as a Design Engineer!</p>
+               
+            </div>
+        </header>
+
+        <section class="section">
+            <h2>What I can</h2>
+            <div class="card-grid">
+                <div class="card skill-card">
+                    <h3>Technical</h3>
+                    <ul class="skill-list">
+                        <li>Programming Language - Java</li><li>Database - SQL</li><li>Web Development - HTML,  CSS</li><li>Core CS Fundamentals - DSA,  OOPS</li>
+                    </ul>
+                </div>
+                <div class="card skill-card">
+                    <h3>Certifications</h3>
+                    <ul class="skill-list">
+                        <li>GLOBAL CERTIFICATION  -  AWS Cloud Practitioner</li><li>NPTEL CERTIFICATION     -  Cloud Computing, IOT</li><li>VALUE ADDED COURSE   -  Data Analytics</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Projects</h2>
+            <div class="card-grid">
+                <div class="project"><h3> End-to-End Tracking System for Dual-Use  Chemicals  -   Smart India Hackathon 2024 | Finalist</h3><p>Designed an IoT-based system for end-to-end  tracking of dual-use chemicals, enabling secure, real time monitoring, traceability, and tamper detection  from production to end-use/export.</p></div><div class="project"><h3>Blockchain Based Online Voting System </h3><p>Blockchain-Based Online Voting System – Designed a secure, transparent online voting platform using blockchain technology with Aadhar-based and biometric authentication. Implemented end-to-end vote verification using PHP, MySQL, and blockchain integration to ensure tamper-proof, decentralized voting and real-time result transparency.</p></div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="custom-section"><h2>Internship</h2><ul><li>Completed internship on Blogger website  development</li><li>Role: Web Development Intern</li><li>Developed and customized Blogger-based websites using HTML, CSS, and JavaScript to enhance layout and user interface.</li><li>Strengthened practical knowledge of frontend development and web hosting.</li></ul></div>
+        </section>
+        
+        <div class="contact">
+            <h2 style="font-size: 4rem;">Contact</h2>
+            
+          <div class="contact">
+            <h3><i class="fas fa-phone"></i> 9994700729</h3>
+            <h3><i class="fas fa-envelope"></i> meikeerthy4lmk@gmail.com</h3>
+            <a href="https://www.linkedin.com/in/meikeerthy-lakshmanan-975b36257/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/Meikeerthy" target="_blank"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <footer>
+            <p>©  MEIKEERTHY L. All systems operational.</p>
+        </footer>
+    </div>
+</body>
+</html>
